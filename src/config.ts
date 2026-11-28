@@ -5,7 +5,7 @@
 
 export const SHOP = {
   name: 'ReDLine Shop',
-  tagline: 'Донат в игры без лишних шагов',
+  tagline: 'Донат и покупки в любые игры, приложения',
 
   /** Ник, в который ведут все кнопки с ценой. */
   sellerUsername: 'Mobile_Game_YT1',
