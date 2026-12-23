@@ -23,6 +23,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/charity', label: 'Благотворительность', end: false },
   { to: '/referrals', label: 'Рефералы', end: false },
   { to: '/creator', label: '👑Создатель', end: false },
+  { to: '/offerta', label: 'Оферта', end: false },
 ]
 
 /** Шапка сайта: логотип, навигация, переключатель валюты и кнопка Telegram. */
