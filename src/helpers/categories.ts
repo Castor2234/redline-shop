@@ -15,6 +15,7 @@ export type SubcategoryInfo = {
 
 /** Ручные правки, если автоматические slug/title/description не подходят. */
 const OVERRIDES: Record<string, Partial<Pick<SubcategoryInfo, 'slug' | 'title' | 'description'>>> = {
+  'Графический дизайн': { slug: 'graf-design' },
   // 'Brawl Stars': { description: 'Гемы, Brawl Pass и Pro Pass для Brawl Stars. ...' },
 }
 
