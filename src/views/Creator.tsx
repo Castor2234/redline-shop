@@ -14,12 +14,12 @@ export default function Creator() {
           </div>
 
           <div className="creator__details">
-            <h2>💳 Реквизиты для оплаты</h2>
+            <h2>💳 Реквизиты</h2>
             <p className="creator__detail">
               Плательщик НПД: Драгун Артур Валерьянович
             </p>
             <p className="creator__detail">УНП: СЕ6755694</p>
-            <p className="creator__detail">Почта для перевода: artyr.dragyn7@gmail.com</p>
+            <p className="creator__detail">Почта: artyr.dragyn7@gmail.com</p>
           </div>
         </div>
       </section>
