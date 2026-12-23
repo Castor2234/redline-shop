@@ -20,6 +20,26 @@
   color: var(--brand);
 }
 
+.creator__details {
+  margin-top: 32px;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.creator__details h2 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  color: var(--text);
+}
+
+.creator__detail {
+  margin: 6px 0;
+  color: var(--text-muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
 @media (max-width: 700px) {
   .creator__text {
     max-width: 100%;

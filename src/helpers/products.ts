@@ -344,7 +344,7 @@ export const PRODUCTS: Product[] = [
     subcategory: 'TikTok',
     kind: 'currency',
     title: 'TikTok 70 монет',
-    options: [{ price: 799, priceByn: 31 }],
+    options: [{ price: 899, priceByn: 35 }],
     requires: 'Заход на аккаунт',
     popular: true,
     keywords: ['тикток', 'монеты'],
