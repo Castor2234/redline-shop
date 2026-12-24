@@ -31,6 +31,14 @@ export default function Footer() {
           >
             {SHOP.sellerUsername}
           </a>
+          <a
+            className="footer__link"
+            href={SHOP.offertaUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Публичная оферта
+          </a>
         </div>
 
         <div className="footer__col">

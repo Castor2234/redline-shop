@@ -15,6 +15,9 @@ export const SHOP = {
   reviewsUrl: 'https://t.me/redlineshopchat',
   reviewsLabel: '@redlineshopchat',
 
+  /** Публичная оферта (PDF лежит в public/assets). */
+  offertaUrl: '/assets/redlineshop_offerta.pdf',
+
   /** Сколько времени обычно занимает выдача — показывается на главной. */
   deliveryTime: '5–15 минут',
   workingHours: '9:00 — 00:00 (МСК)',
